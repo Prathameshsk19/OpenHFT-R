@@ -1,0 +1,13 @@
+# Simulation outputs
+results/price_test
+*.vcd
+*.fst
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor files
+.vscode/
+*.swp
